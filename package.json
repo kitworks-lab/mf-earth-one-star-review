@@ -1,0 +1,14 @@
+{
+  "name": "mf-earth-one-star-review",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A deterministic one-line, one-star review of Planet Earth.",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node main.ts",
+    "test": "node --test --test-isolation=none test/entry.test.ts"
+  }
+}
